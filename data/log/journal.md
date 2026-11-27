@@ -290,3 +290,6 @@ Wpisy chronologicznie, najnowsze na dole. Objawy, samopoczucie, energia, stres, 
 
 ## 2026-11-26
 - notatki: 17:37 – stolec typ 5 w skali bristolskiej
+
+## 2026-11-27
+- notatki: 10:39 – stolec typ 5 w skali bristolskiej
