@@ -296,3 +296,6 @@ Wpisy chronologicznie, najnowsze na dole. Objawy, samopoczucie, energia, stres, 
 
 ## 2026-11-29
 - objawy: kolano prawe – ból 2/10 na ok. 8. km biegu, potem 0/10 do końca i po biegu (long 10.27 km / 73.9 min, śr. HR 144, RPE 2 – z Garmina)
+
+## 2026-11-30
+- notatki: 10:46 – stolec typ 4 w skali bristolskiej
