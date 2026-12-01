@@ -11,14 +11,13 @@ Asystent sprawdza ten plik przy interpretacji badań (np. witamina D, B12, żela
 | Witamina D3 | 2000 IU | 1×/dzień | b.d. | samodzielnie | |
 | Magne B6 Forte (magnez + wit. B6) | 1 tabl. | 1×/dzień | b.d. | samodzielnie | |
 | Olimp Gold Omega-3 | 1 kaps. | 1×/dzień | b.d. | samodzielnie | dawka EPA/DHA b.d. |
-| Enterol (Saccharomyces boulardii, probiotyk) | 1 kaps. | 1×/dzień | ok. 2026-09-23 (wg pacjenta 2026-10-07: „od dwóch tygodni”) | nieregularne wypróżnienia po okresie dużego stresu; samodzielnie | |
 | Dymista (azelastyna + flutykazon, aerozol do nosa) | 1 dawka do każdego otworu nosowego (wg pacjenta 2026-11-16) | doraźnie | b.d. | zatoki/alergia; laryngolog | |
 
 ## Historyczne (odstawione)
 
 | Nazwa | Dawka | Od | Do | Powód odstawienia |
 |---|---|---|---|---|
-| brak (wg pacjenta 2026-10-02) | | | | |
+| Enterol (Saccharomyces boulardii, probiotyk) | 1 kaps. 1×/dzień | ok. 2026-09-23 | 2026-11-30 (od 2026-12-01 wyłączony ze standardowych suplementów, wg pacjenta) | b.d. – przyjmowany samodzielnie na nieregularne wypróżnienia po okresie dużego stresu |
 
 ## Szczepienia
 
