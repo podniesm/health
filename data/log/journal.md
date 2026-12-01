@@ -299,3 +299,6 @@ Wpisy chronologicznie, najnowsze na dole. Objawy, samopoczucie, energia, stres, 
 
 ## 2026-11-30
 - notatki: 10:46 – stolec typ 4 w skali bristolskiej
+
+## 2026-12-01
+- objawy: kolano prawe – ból 3/10, zgłoszony 09:21, ok. 25 min po biegu (bieg E 7.58 km / 54 min + 6×20 s przebieżek, śr. HR 147 bez artefaktu 1. km, RPE 3 – z Garmina); moment (w trakcie / po biegu) i lokalizacja nie podane
