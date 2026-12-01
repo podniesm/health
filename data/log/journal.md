@@ -302,3 +302,4 @@ Wpisy chronologicznie, najnowsze na dole. Objawy, samopoczucie, energia, stres, 
 
 ## 2026-12-01
 - objawy: kolano prawe – ból 3/10 w trakcie wolnego biegu, mniej więcej w połowie dystansu; przy przebieżkach (szybszy bieg) bez bólu; lokalizacja: okolice rzepki, część środkowo-zewnętrzna (bieg E 7.58 km / 54 min + 6×20 s przebieżek, śr. HR 147 bez artefaktu 1. km, RPE 3, kadencja w biegu E 160–166, w przebieżkach 172–175 – z Garmina); zgłoszone 09:21, ok. 25 min po biegu; 09:35 – kolano 0/10 (ból ustąpił po biegu); buty te same co zwykle (EVO SL Solar Yellow 1, 321.6 km)
+- notatki: 14:01 – stolec typ 5 w skali bristolskiej (1. dzień bez Enterolu)
