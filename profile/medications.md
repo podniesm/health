@@ -17,7 +17,7 @@ Asystent sprawdza ten plik przy interpretacji badań (np. witamina D, B12, żela
 
 | Nazwa | Dawka | Od | Do | Powód odstawienia |
 |---|---|---|---|---|
-| Enterol (Saccharomyces boulardii, probiotyk) | 1 kaps. 1×/dzień | ok. 2026-09-23 | 2026-11-30 (od 2026-12-01 wyłączony ze standardowych suplementów, wg pacjenta) | b.d. – przyjmowany samodzielnie na nieregularne wypróżnienia po okresie dużego stresu |
+| Enterol (Saccharomyces boulardii, probiotyk) | 1 kaps. 1×/dzień | ok. 2026-09-23 | 2026-11-30 (od 2026-12-01 wyłączony ze standardowych suplementów, wg pacjenta) | skończyło się opakowanie; dolegliwości żołądkowo-jelitowe ustąpiły, samopoczucie dobre (wg pacjenta 2026-12-01); przyjmowany samodzielnie na nieregularne wypróżnienia po okresie dużego stresu |
 
 ## Szczepienia
 
