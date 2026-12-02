@@ -306,3 +306,4 @@ Wpisy chronologicznie, najnowsze na dole. Objawy, samopoczucie, energia, stres, 
 
 ## 2026-12-02
 - objawy: kolano prawe – rano 0/10 (dzień po biegu 7.58 km, 1.12 w trakcie biegu 3/10)
+- objawy: kolano prawe – ból 0/10 po siłowni (46 min, śr. HR 109, z Garmina), w tym przysiady bułgarskie 3 × 8 / nogę bez bólu (pierwszy wpis tego ćwiczenia w danych; ciężar nie podany)
