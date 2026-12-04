@@ -307,3 +307,7 @@ Wpisy chronologicznie, najnowsze na dole. Objawy, samopoczucie, energia, stres, 
 ## 2026-12-02
 - objawy: kolano prawe – rano 0/10 (dzień po biegu 7.58 km, 1.12 w trakcie biegu 3/10)
 - objawy: kolano prawe – ból 0/10 po siłowni (46 min, śr. HR 109, z Garmina), w tym przysiady bułgarskie 3 × 8 / nogę z ciężarem 8 kg bez bólu (pierwszy wpis tego ćwiczenia w danych); RPE 3
+- notatki: wieczorem spotkanie w pracy, 3 lampki wina, późny powrót do domu, zero odpoczynku → noc na 03.12: sen 3.5 h (01:15–05:43), score 31, brak REM; 03.12: HRV 32 ms (zwykle 44–57), tętno spocz. 52, stres 32 – z Garmina
+
+## 2026-12-04
+- objawy: kolano prawe – 0/10 po siłowni (50 min, śr. HR 110, z Garmina); RPE 6; regeneracja po 03.12 wróciła: sen 7.3 h / score 90, HRV 49, tętno spocz. 49, stres 12
